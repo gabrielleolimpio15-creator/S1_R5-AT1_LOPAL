@@ -1,15 +1,23 @@
-let numero=Number(prompt("digite um número: "));
- 
-if(isNaN(numero)){
-    alert("Insira um número válido!");
-}else{
-    let mensagem =`tabuada do ${numero}: `;
-}
+let opcao;
 
-     for(let i=1; i<=10; i++)
-mensagem += `\n${numero} x ${i} = ${numero * i}|`;
+do {
+ opcao = Number(prompt("menu: 1 - Insirir produto, 2 - Listar produtos, 3 - Sair"));
+    switch (opcao) {
+        case 1:
+      
+            break;
+        case 2:
+            
+            break;
+        case 3:
+            alert("sistema encerrado!");
+            break;
+        default:
+            alert("Opção inválida!");
+    }
 
-alert(mensagem);
+} while (opcao !== 3);
+
    
 
 
