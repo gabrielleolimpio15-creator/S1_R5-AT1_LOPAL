@@ -1,7 +1,16 @@
-let soma= 0;
-//variavel para identificador a soma 
-for (let i = 0; i < 10; i++) {
-    soma += i;
-//soma recebe o valor da soma mais o valor de i
+let numero=Number(prompt("digite um número: "));
+ 
+if(isNaN(numero)){
+    alert("Insira um número válido!");
+}else{
+    let mensagem =`tabuada do ${numero}: `;
 }
- alert (soma);
+
+     for(let i=1; i<=10; i++)
+mensagem += `\n${numero} x ${i} = ${numero * i}|`;
+
+alert(mensagem);
+   
+
+
+
