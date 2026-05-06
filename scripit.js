@@ -1,22 +1,14 @@
-let opcao;
+let numero;
+let soma= 0;
+let contador = 0;
 
-do {
- opcao = Number(prompt("menu: 1 - Insirir produto, 2 - Listar produtos, 3 - Sair"));
-    switch (opcao) {
-        case 1:
-      
-            break;
-        case 2:
-            
-            break;
-        case 3:
-            alert("sistema encerrado!");
-            break;
-        default:
-            alert("Opção inválida!");
-    }
-
-} while (opcao !== 3);
+while (contador < 10) {
+    numero = Number(prompt("Digite um número:"));
+    soma += numero;
+   contador ++;
+}
+let media = soma / 10;
+        alert("A média dos números digitados é: " + media);
 
    
 
